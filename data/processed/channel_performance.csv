@@ -1,0 +1,4 @@
+channel,actual_contacts,forecast_contacts,wape,weighted_service_level,avg_aht_seconds,avg_speed_answer_seconds,avg_occupancy,avg_shrinkage,abandoned_contacts,backlog_added,understaffed_intervals,understaffing_cost_usd,overstaffing_cost_usd
+Voice,545090,551722,0.128973,0.859128,624.16,21.76,0.725336,0.227388,12334,0,2589,63753.16,43021.8
+Chat,447899,443786,0.140221,0.865711,794.79,30.88,0.67413,0.227241,9356,0,1441,23923.8,27242.25
+Email,383683,383404,0.152775,0.904177,550.89,5327.39,0.677763,0.227035,0,9916,1443,14538.25,27784.8

@@ -1,0 +1,4 @@
+channel_id,channel_name,interval_minutes,sla_target_seconds,sla_target_pct,target_occupancy,concurrency_factor,base_aht_seconds,cost_per_abandonment_usd
+CH01,Voice,30,30,0.8,0.85,1.0,620,4.5
+CH02,Chat,30,45,0.85,0.82,2.2,790,2.25
+CH03,Email,30,14400,0.9,0.78,1.35,540,1.2

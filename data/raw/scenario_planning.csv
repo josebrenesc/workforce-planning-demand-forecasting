@@ -1,0 +1,7 @@
+scenario_id,scenario_name,demand_multiplier,shrinkage_assumption,aht_multiplier,required_staff_hours,scheduled_staff_hours_needed,staffing_variance_hours,projected_service_level_pct,projected_abandonments,projected_operational_cost_usd
+SCN01,Baseline,1.0,0.24,1.0,240977.0,317075.0,-2662.0,0.873825,21690,200264.06
+SCN02,Demand +10%,1.1,0.24,1.0,265074.7,348782.5,29045.5,0.848825,23859,200680.7
+SCN03,Demand +20%,1.2,0.24,1.0,289172.4,380490.0,60753.0,0.823825,26028,201097.33
+SCN04,Shrinkage Improvement,1.0,0.18,1.0,240977.0,293874.39,-25862.61,0.906825,16268,171643.8
+SCN05,AHT Improvement 8%,1.0,0.24,0.92,221698.84,291709.0,-28028.0,0.899425,19955,194288.47
+SCN06,Combined Efficiency,1.1,0.18,0.92,243868.72,297400.88,-22336.12,0.929425,16463,166695.47

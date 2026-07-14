@@ -1,0 +1,116 @@
+-- Core DAX measures
+
+Actual Contacts =
+SUM(Interval_Demand[actual_contacts])
+
+Forecast Contacts =
+SUM(Interval_Demand[forecast_contacts])
+
+Absolute Forecast Error =
+SUMX(
+    Interval_Demand,
+    ABS(
+        Interval_Demand[actual_contacts]
+        - Interval_Demand[forecast_contacts]
+    )
+)
+
+WAPE =
+DIVIDE(
+    [Absolute Forecast Error],
+    [Actual Contacts],
+    0
+)
+
+Forecast Bias Contacts =
+[Forecast Contacts] - [Actual Contacts]
+
+Weighted Service Level =
+DIVIDE(
+    SUMX(
+        Interval_Demand,
+        Interval_Demand[service_level_pct]
+            * Interval_Demand[actual_contacts]
+    ),
+    [Actual Contacts],
+    0
+)
+
+Average Occupancy =
+AVERAGE(Staffing_Requirements[occupancy_rate])
+
+Average Shrinkage =
+AVERAGE(Staffing_Requirements[shrinkage_rate])
+
+Required Staff Units =
+SUM(Staffing_Requirements[required_staff])
+
+Scheduled Staff Units =
+SUM(Staffing_Requirements[scheduled_staff])
+
+Actual Staff Units =
+SUM(Staffing_Requirements[actual_staff])
+
+Average Staffing Gap =
+AVERAGE(Staffing_Requirements[staffing_gap])
+
+Understaffed Intervals =
+CALCULATE(
+    COUNTROWS(Staffing_Requirements),
+    Staffing_Requirements[staffing_gap] < 0
+)
+
+On-Target Intervals =
+CALCULATE(
+    COUNTROWS(Staffing_Requirements),
+    Staffing_Requirements[staffing_gap] = 0
+)
+
+Overstaffed Intervals =
+CALCULATE(
+    COUNTROWS(Staffing_Requirements),
+    Staffing_Requirements[staffing_gap] > 0
+)
+
+Understaffing Cost =
+SUM(Staffing_Requirements[estimated_understaffing_cost_usd])
+
+Overstaffing Cost =
+SUM(Staffing_Requirements[estimated_overstaffing_cost_usd])
+
+Abandoned Contacts =
+SUM(Interval_Demand[abandoned_contacts])
+
+Backlog Added =
+SUM(Interval_Demand[backlog_added])
+
+Average Schedule Adherence =
+AVERAGE(Attendance[schedule_adherence_pct])
+
+Absence Rate =
+DIVIDE(
+    SUM(Attendance[absent_minutes]),
+    SUM(Attendance[scheduled_minutes]),
+    0
+)
+
+Scheduled Hours =
+DIVIDE(
+    SUM(Attendance[scheduled_minutes]),
+    60,
+    0
+)
+
+Logged Hours =
+DIVIDE(
+    SUM(Attendance[actual_logged_minutes]),
+    60,
+    0
+)
+
+Overtime Hours =
+DIVIDE(
+    SUM(Attendance[overtime_minutes]),
+    60,
+    0
+)

@@ -1,0 +1,7 @@
+forecast_version,channel,forecast_days,avg_mape,wape,avg_bias_contacts
+Initial,Chat,273,0.084646,0.08543,46.94
+Initial,Email,273,0.080287,0.081067,45.38
+Initial,Voice,273,0.085734,0.087279,48.33
+Revised,Chat,273,0.043883,0.044153,6.12
+Revised,Email,273,0.04606,0.046275,9.71
+Revised,Voice,273,0.042644,0.04311,-4.27

@@ -1,0 +1,241 @@
+agent_id,team_name,site,primary_channel,experience_level,employment_type,hire_date,hourly_cost_usd,active_flag
+AG0001,Orion,Costa Rica,Email,Junior,Full-Time,2022-01-17,9.21,1
+AG0002,Summit,Costa Rica,Email,Intermediate,Full-Time,2022-05-21,10.03,1
+AG0003,Nova,Mexico,Email,Senior,Full-Time,2022-05-24,11.58,1
+AG0004,Summit,Mexico,Chat,Junior,Full-Time,2024-01-17,8.77,1
+AG0005,Summit,Costa Rica,Voice,Intermediate,Full-Time,2024-12-20,9.44,1
+AG0006,Vertex,Mexico,Chat,Junior,Full-Time,2022-11-24,8.64,1
+AG0007,Orion,Mexico,Voice,Intermediate,Full-Time,2022-09-22,10.83,1
+AG0008,Atlas,Mexico,Email,Senior,Full-Time,2024-07-15,13.52,1
+AG0009,Orion,Costa Rica,Voice,Junior,Full-Time,2025-02-08,8.0,1
+AG0010,Nova,Costa Rica,Voice,Junior,Full-Time,2023-12-30,8.47,1
+AG0011,Summit,Costa Rica,Email,Intermediate,Full-Time,2022-08-23,10.85,1
+AG0012,Summit,Remote US,Voice,Intermediate,Full-Time,2022-11-25,17.21,1
+AG0013,Pioneer,Mexico,Voice,Intermediate,Full-Time,2022-11-10,9.4,1
+AG0014,Vertex,Remote US,Chat,Junior,Full-Time,2024-10-27,13.7,1
+AG0015,Summit,Costa Rica,Voice,Senior,Full-Time,2024-11-26,13.8,1
+AG0016,Vertex,Mexico,Voice,Junior,Part-Time,2022-06-20,7.3,1
+AG0017,Pioneer,Costa Rica,Chat,Intermediate,Part-Time,2025-01-14,11.28,1
+AG0018,Nova,Mexico,Email,Senior,Full-Time,2025-02-08,12.32,1
+AG0019,Summit,Costa Rica,Email,Junior,Full-Time,2025-01-09,9.67,1
+AG0020,Pioneer,Costa Rica,Chat,Senior,Part-Time,2022-03-11,13.54,1
+AG0021,Summit,Remote US,Voice,Junior,Full-Time,2024-08-07,14.09,1
+AG0022,Nova,Costa Rica,Voice,Junior,Full-Time,2025-02-05,9.29,1
+AG0023,Pioneer,Mexico,Voice,Junior,Full-Time,2022-08-18,7.13,1
+AG0024,Pioneer,Remote US,Chat,Intermediate,Full-Time,2023-10-23,16.59,1
+AG0025,Atlas,Remote US,Voice,Intermediate,Full-Time,2025-01-18,15.7,1
+AG0026,Vertex,Remote US,Chat,Junior,Full-Time,2024-03-25,15.68,1
+AG0027,Pioneer,Costa Rica,Chat,Intermediate,Full-Time,2022-06-03,11.44,1
+AG0028,Atlas,Mexico,Email,Intermediate,Full-Time,2022-02-06,10.69,1
+AG0029,Vertex,Costa Rica,Chat,Intermediate,Full-Time,2023-09-26,11.24,1
+AG0030,Orion,Remote US,Voice,Intermediate,Full-Time,2024-07-21,16.58,1
+AG0031,Pioneer,Mexico,Email,Junior,Full-Time,2024-07-30,8.45,1
+AG0032,Orion,Costa Rica,Voice,Intermediate,Full-Time,2025-03-28,10.9,1
+AG0033,Nova,Costa Rica,Voice,Intermediate,Full-Time,2023-11-15,10.7,1
+AG0034,Orion,Costa Rica,Voice,Junior,Full-Time,2022-12-28,8.68,1
+AG0035,Vertex,Mexico,Email,Intermediate,Part-Time,2023-01-04,9.6,1
+AG0036,Orion,Costa Rica,Chat,Junior,Full-Time,2022-08-02,8.37,1
+AG0037,Vertex,Remote US,Voice,Intermediate,Full-Time,2024-04-24,17.19,1
+AG0038,Vertex,Remote US,Voice,Senior,Part-Time,2024-05-23,18.96,1
+AG0039,Summit,Costa Rica,Chat,Junior,Part-Time,2023-04-08,7.96,1
+AG0040,Summit,Mexico,Email,Intermediate,Part-Time,2022-05-31,9.83,1
+AG0041,Nova,Costa Rica,Chat,Intermediate,Full-Time,2025-01-07,11.11,1
+AG0042,Pioneer,Remote US,Voice,Senior,Full-Time,2024-02-03,20.36,1
+AG0043,Pioneer,Costa Rica,Chat,Senior,Full-Time,2023-04-18,12.85,1
+AG0044,Atlas,Costa Rica,Voice,Junior,Full-Time,2023-03-14,9.43,1
+AG0045,Summit,Remote US,Chat,Intermediate,Full-Time,2023-10-06,17.0,1
+AG0046,Orion,Costa Rica,Chat,Junior,Full-Time,2025-01-21,8.79,1
+AG0047,Summit,Mexico,Email,Junior,Full-Time,2023-10-10,7.45,1
+AG0048,Nova,Mexico,Voice,Intermediate,Full-Time,2022-08-26,9.43,1
+AG0049,Summit,Mexico,Email,Intermediate,Full-Time,2024-06-21,10.48,1
+AG0050,Pioneer,Mexico,Chat,Junior,Full-Time,2025-02-19,7.86,1
+AG0051,Nova,Mexico,Voice,Intermediate,Full-Time,2025-05-17,10.83,1
+AG0052,Vertex,Costa Rica,Voice,Intermediate,Full-Time,2024-04-17,11.35,1
+AG0053,Vertex,Costa Rica,Chat,Senior,Full-Time,2023-10-13,13.2,1
+AG0054,Nova,Remote US,Chat,Intermediate,Part-Time,2025-02-20,15.84,1
+AG0055,Nova,Remote US,Email,Junior,Full-Time,2022-05-06,14.14,1
+AG0056,Orion,Costa Rica,Chat,Senior,Full-Time,2022-02-27,12.85,1
+AG0057,Pioneer,Mexico,Voice,Junior,Full-Time,2023-07-22,7.3,1
+AG0058,Orion,Costa Rica,Voice,Intermediate,Full-Time,2024-10-15,10.89,1
+AG0059,Vertex,Costa Rica,Voice,Intermediate,Full-Time,2023-10-02,11.28,1
+AG0060,Summit,Costa Rica,Voice,Junior,Full-Time,2022-11-18,8.21,1
+AG0061,Vertex,Costa Rica,Email,Senior,Full-Time,2022-12-24,13.35,1
+AG0062,Orion,Mexico,Voice,Junior,Full-Time,2023-12-24,8.14,1
+AG0063,Orion,Costa Rica,Chat,Intermediate,Full-Time,2025-04-24,10.13,1
+AG0064,Atlas,Mexico,Chat,Intermediate,Full-Time,2022-01-11,11.16,1
+AG0065,Atlas,Costa Rica,Chat,Intermediate,Full-Time,2024-09-07,10.89,1
+AG0066,Atlas,Mexico,Email,Senior,Full-Time,2023-05-29,12.99,1
+AG0067,Pioneer,Mexico,Voice,Junior,Full-Time,2022-05-12,7.5,1
+AG0068,Pioneer,Costa Rica,Chat,Junior,Part-Time,2025-01-16,10.12,1
+AG0069,Vertex,Mexico,Voice,Junior,Full-Time,2025-08-03,8.3,1
+AG0070,Nova,Remote US,Chat,Junior,Full-Time,2025-05-04,15.16,1
+AG0071,Atlas,Remote US,Chat,Junior,Full-Time,2024-03-30,14.06,1
+AG0072,Summit,Remote US,Chat,Senior,Full-Time,2022-08-05,18.74,1
+AG0073,Vertex,Costa Rica,Chat,Senior,Full-Time,2024-07-26,13.05,1
+AG0074,Nova,Costa Rica,Voice,Intermediate,Full-Time,2022-05-22,11.02,1
+AG0075,Pioneer,Mexico,Email,Senior,Full-Time,2023-08-18,13.56,1
+AG0076,Atlas,Mexico,Voice,Intermediate,Part-Time,2025-04-30,9.66,1
+AG0077,Pioneer,Costa Rica,Voice,Intermediate,Full-Time,2022-11-01,10.52,1
+AG0078,Orion,Costa Rica,Voice,Junior,Full-Time,2024-07-25,9.33,1
+AG0079,Nova,Costa Rica,Email,Senior,Full-Time,2024-08-14,13.7,1
+AG0080,Orion,Mexico,Voice,Junior,Full-Time,2023-01-07,9.01,1
+AG0081,Summit,Costa Rica,Chat,Junior,Full-Time,2023-08-07,9.58,1
+AG0082,Pioneer,Costa Rica,Voice,Intermediate,Full-Time,2024-07-09,10.55,1
+AG0083,Nova,Mexico,Email,Intermediate,Full-Time,2025-06-03,10.51,1
+AG0084,Orion,Costa Rica,Chat,Junior,Full-Time,2023-08-30,8.31,1
+AG0085,Pioneer,Remote US,Voice,Intermediate,Part-Time,2024-12-11,16.41,1
+AG0086,Atlas,Costa Rica,Chat,Junior,Full-Time,2024-11-09,9.2,1
+AG0087,Atlas,Remote US,Voice,Intermediate,Full-Time,2023-05-26,16.04,1
+AG0088,Summit,Costa Rica,Email,Intermediate,Full-Time,2023-04-17,10.77,1
+AG0089,Orion,Mexico,Voice,Intermediate,Full-Time,2023-03-21,9.69,1
+AG0090,Pioneer,Costa Rica,Voice,Intermediate,Full-Time,2023-03-02,12.11,1
+AG0091,Summit,Remote US,Email,Intermediate,Full-Time,2024-05-02,16.78,1
+AG0092,Pioneer,Costa Rica,Voice,Junior,Part-Time,2022-12-18,9.0,1
+AG0093,Atlas,Costa Rica,Voice,Junior,Full-Time,2025-01-09,9.44,1
+AG0094,Pioneer,Remote US,Email,Intermediate,Full-Time,2025-01-05,16.48,1
+AG0095,Orion,Remote US,Chat,Junior,Full-Time,2024-10-08,14.83,1
+AG0096,Pioneer,Costa Rica,Chat,Senior,Full-Time,2024-08-05,13.48,1
+AG0097,Pioneer,Costa Rica,Voice,Intermediate,Full-Time,2023-11-23,11.25,1
+AG0098,Summit,Mexico,Chat,Senior,Full-Time,2022-12-11,13.45,1
+AG0099,Atlas,Costa Rica,Voice,Intermediate,Full-Time,2023-01-11,10.7,1
+AG0100,Pioneer,Remote US,Voice,Junior,Part-Time,2022-10-13,15.05,1
+AG0101,Atlas,Costa Rica,Voice,Senior,Full-Time,2024-08-11,13.46,1
+AG0102,Orion,Mexico,Voice,Intermediate,Full-Time,2023-11-07,9.11,1
+AG0103,Summit,Remote US,Chat,Junior,Full-Time,2023-07-22,14.79,1
+AG0104,Nova,Mexico,Voice,Senior,Full-Time,2024-03-14,13.63,1
+AG0105,Orion,Costa Rica,Voice,Intermediate,Full-Time,2022-03-09,11.93,1
+AG0106,Pioneer,Mexico,Voice,Intermediate,Part-Time,2024-10-06,9.71,1
+AG0107,Pioneer,Costa Rica,Chat,Intermediate,Part-Time,2023-01-05,10.14,1
+AG0108,Pioneer,Costa Rica,Email,Junior,Full-Time,2025-06-25,8.75,1
+AG0109,Summit,Costa Rica,Email,Intermediate,Full-Time,2024-11-13,10.09,1
+AG0110,Atlas,Costa Rica,Voice,Intermediate,Full-Time,2023-10-09,10.59,1
+AG0111,Orion,Mexico,Voice,Junior,Full-Time,2024-06-13,7.83,1
+AG0112,Vertex,Costa Rica,Voice,Intermediate,Full-Time,2022-06-04,10.54,1
+AG0113,Summit,Remote US,Chat,Junior,Full-Time,2022-07-29,15.32,1
+AG0114,Orion,Costa Rica,Chat,Intermediate,Full-Time,2025-04-09,9.09,1
+AG0115,Atlas,Costa Rica,Email,Intermediate,Full-Time,2022-05-04,9.73,1
+AG0116,Pioneer,Costa Rica,Voice,Junior,Full-Time,2023-07-28,9.8,1
+AG0117,Atlas,Costa Rica,Voice,Junior,Full-Time,2022-04-09,8.2,1
+AG0118,Nova,Mexico,Email,Intermediate,Full-Time,2025-06-17,10.25,1
+AG0119,Nova,Mexico,Voice,Intermediate,Full-Time,2022-11-20,10.55,1
+AG0120,Nova,Costa Rica,Voice,Junior,Full-Time,2024-10-30,9.0,1
+AG0121,Vertex,Costa Rica,Email,Junior,Full-Time,2025-02-19,8.24,1
+AG0122,Pioneer,Costa Rica,Voice,Junior,Full-Time,2022-02-19,9.18,1
+AG0123,Nova,Costa Rica,Voice,Junior,Full-Time,2025-06-07,8.92,1
+AG0124,Atlas,Remote US,Email,Junior,Full-Time,2025-01-31,14.59,1
+AG0125,Summit,Remote US,Voice,Junior,Full-Time,2025-01-15,13.66,1
+AG0126,Pioneer,Mexico,Chat,Junior,Full-Time,2025-01-04,8.45,1
+AG0127,Pioneer,Remote US,Voice,Intermediate,Full-Time,2024-01-25,16.73,1
+AG0128,Orion,Costa Rica,Email,Intermediate,Full-Time,2022-01-22,10.94,1
+AG0129,Orion,Costa Rica,Chat,Senior,Full-Time,2025-04-16,13.78,1
+AG0130,Nova,Costa Rica,Voice,Junior,Full-Time,2024-01-08,9.39,1
+AG0131,Orion,Remote US,Voice,Junior,Full-Time,2025-03-24,14.02,1
+AG0132,Summit,Costa Rica,Email,Junior,Full-Time,2025-04-09,7.64,1
+AG0133,Summit,Remote US,Voice,Junior,Full-Time,2022-06-29,14.29,1
+AG0134,Summit,Costa Rica,Chat,Junior,Full-Time,2025-03-04,8.0,1
+AG0135,Pioneer,Mexico,Email,Junior,Full-Time,2022-01-25,7.62,1
+AG0136,Vertex,Costa Rica,Chat,Senior,Part-Time,2022-08-10,13.63,1
+AG0137,Nova,Remote US,Voice,Junior,Full-Time,2021-12-22,14.74,1
+AG0138,Pioneer,Costa Rica,Voice,Senior,Full-Time,2024-04-20,13.13,1
+AG0139,Summit,Mexico,Voice,Junior,Full-Time,2025-08-05,7.37,1
+AG0140,Vertex,Remote US,Email,Intermediate,Full-Time,2022-09-03,16.42,1
+AG0141,Orion,Costa Rica,Voice,Junior,Part-Time,2025-03-09,8.22,1
+AG0142,Pioneer,Costa Rica,Voice,Intermediate,Full-Time,2024-04-03,11.62,1
+AG0143,Orion,Remote US,Voice,Intermediate,Full-Time,2024-12-27,17.48,1
+AG0144,Orion,Costa Rica,Email,Intermediate,Full-Time,2021-12-23,10.19,1
+AG0145,Nova,Mexico,Voice,Intermediate,Full-Time,2024-09-21,10.6,1
+AG0146,Pioneer,Mexico,Email,Senior,Full-Time,2024-02-16,12.68,1
+AG0147,Atlas,Costa Rica,Chat,Senior,Full-Time,2022-12-13,13.82,1
+AG0148,Summit,Costa Rica,Email,Senior,Full-Time,2025-01-22,12.82,1
+AG0149,Nova,Mexico,Chat,Senior,Full-Time,2023-09-24,12.99,1
+AG0150,Nova,Mexico,Chat,Senior,Full-Time,2024-02-18,13.19,1
+AG0151,Orion,Costa Rica,Chat,Junior,Full-Time,2024-06-17,8.55,1
+AG0152,Summit,Remote US,Email,Junior,Full-Time,2022-07-22,14.58,1
+AG0153,Nova,Remote US,Chat,Intermediate,Full-Time,2025-02-02,15.79,1
+AG0154,Atlas,Costa Rica,Chat,Senior,Full-Time,2024-07-03,12.98,1
+AG0155,Vertex,Costa Rica,Voice,Intermediate,Full-Time,2025-02-13,10.72,1
+AG0156,Orion,Costa Rica,Voice,Senior,Full-Time,2024-04-04,14.6,1
+AG0157,Nova,Costa Rica,Chat,Junior,Full-Time,2024-01-26,9.08,1
+AG0158,Vertex,Costa Rica,Voice,Senior,Full-Time,2023-09-24,13.24,1
+AG0159,Orion,Mexico,Chat,Intermediate,Full-Time,2022-12-16,11.01,1
+AG0160,Pioneer,Mexico,Voice,Intermediate,Full-Time,2025-04-18,11.01,1
+AG0161,Pioneer,Costa Rica,Chat,Senior,Full-Time,2024-12-31,13.62,1
+AG0162,Pioneer,Remote US,Chat,Intermediate,Full-Time,2021-12-21,16.19,1
+AG0163,Atlas,Costa Rica,Email,Senior,Full-Time,2025-03-08,13.06,1
+AG0164,Orion,Mexico,Voice,Intermediate,Full-Time,2023-01-23,9.32,1
+AG0165,Nova,Costa Rica,Chat,Intermediate,Full-Time,2024-10-07,10.88,1
+AG0166,Atlas,Costa Rica,Email,Junior,Part-Time,2025-05-12,8.17,1
+AG0167,Summit,Costa Rica,Voice,Intermediate,Full-Time,2024-02-09,11.19,1
+AG0168,Vertex,Costa Rica,Voice,Senior,Full-Time,2025-06-25,12.73,1
+AG0169,Pioneer,Costa Rica,Chat,Intermediate,Full-Time,2024-07-24,10.75,1
+AG0170,Orion,Costa Rica,Chat,Junior,Full-Time,2021-12-05,9.22,1
+AG0171,Atlas,Costa Rica,Voice,Senior,Full-Time,2025-08-15,14.42,1
+AG0172,Atlas,Costa Rica,Chat,Intermediate,Full-Time,2023-12-06,9.87,1
+AG0173,Atlas,Costa Rica,Voice,Senior,Part-Time,2022-04-09,13.81,1
+AG0174,Nova,Mexico,Voice,Intermediate,Full-Time,2025-05-30,9.83,1
+AG0175,Vertex,Mexico,Voice,Junior,Full-Time,2024-08-04,7.23,1
+AG0176,Vertex,Costa Rica,Chat,Intermediate,Full-Time,2023-12-07,11.46,1
+AG0177,Atlas,Remote US,Voice,Intermediate,Full-Time,2022-01-03,17.02,1
+AG0178,Vertex,Costa Rica,Voice,Intermediate,Full-Time,2023-08-07,10.85,1
+AG0179,Orion,Costa Rica,Voice,Senior,Full-Time,2025-07-22,13.66,1
+AG0180,Orion,Costa Rica,Chat,Senior,Full-Time,2022-12-05,13.1,1
+AG0181,Summit,Remote US,Chat,Senior,Full-Time,2022-04-03,19.47,1
+AG0182,Pioneer,Remote US,Voice,Junior,Full-Time,2025-01-27,14.25,1
+AG0183,Nova,Mexico,Chat,Intermediate,Full-Time,2023-01-05,9.76,1
+AG0184,Pioneer,Costa Rica,Chat,Intermediate,Full-Time,2024-03-15,10.41,1
+AG0185,Summit,Costa Rica,Chat,Junior,Part-Time,2024-04-08,9.23,1
+AG0186,Nova,Remote US,Voice,Senior,Full-Time,2023-01-04,20.51,1
+AG0187,Nova,Mexico,Voice,Junior,Full-Time,2023-02-17,8.41,1
+AG0188,Nova,Mexico,Chat,Intermediate,Part-Time,2024-01-08,11.15,1
+AG0189,Atlas,Remote US,Voice,Intermediate,Part-Time,2025-01-17,15.82,1
+AG0190,Atlas,Costa Rica,Chat,Intermediate,Full-Time,2024-02-27,10.12,1
+AG0191,Nova,Remote US,Chat,Junior,Part-Time,2023-11-24,14.66,1
+AG0192,Summit,Costa Rica,Email,Junior,Full-Time,2023-08-04,8.36,1
+AG0193,Orion,Remote US,Chat,Intermediate,Full-Time,2021-12-02,16.87,1
+AG0194,Nova,Costa Rica,Email,Intermediate,Full-Time,2023-11-25,10.97,1
+AG0195,Pioneer,Mexico,Email,Intermediate,Full-Time,2025-02-01,10.48,1
+AG0196,Summit,Remote US,Voice,Junior,Full-Time,2024-06-17,14.63,1
+AG0197,Pioneer,Costa Rica,Voice,Intermediate,Full-Time,2024-05-02,11.49,1
+AG0198,Summit,Costa Rica,Voice,Junior,Full-Time,2025-05-20,9.29,1
+AG0199,Pioneer,Costa Rica,Email,Junior,Full-Time,2022-09-06,7.72,1
+AG0200,Nova,Costa Rica,Chat,Intermediate,Full-Time,2023-07-09,10.59,1
+AG0201,Atlas,Mexico,Chat,Intermediate,Full-Time,2025-03-01,9.98,1
+AG0202,Summit,Costa Rica,Email,Intermediate,Full-Time,2025-05-15,10.48,1
+AG0203,Orion,Mexico,Chat,Intermediate,Full-Time,2022-12-03,10.76,1
+AG0204,Orion,Mexico,Email,Junior,Full-Time,2024-09-17,8.33,1
+AG0205,Summit,Remote US,Chat,Intermediate,Full-Time,2022-01-04,16.24,1
+AG0206,Summit,Costa Rica,Email,Intermediate,Full-Time,2022-03-20,11.33,1
+AG0207,Pioneer,Costa Rica,Voice,Junior,Full-Time,2023-01-03,8.85,1
+AG0208,Summit,Mexico,Voice,Junior,Full-Time,2025-06-12,7.73,1
+AG0209,Nova,Costa Rica,Email,Junior,Part-Time,2022-09-09,8.54,1
+AG0210,Pioneer,Mexico,Voice,Junior,Full-Time,2022-02-25,7.24,1
+AG0211,Orion,Costa Rica,Chat,Junior,Full-Time,2023-03-19,7.95,1
+AG0212,Orion,Mexico,Voice,Junior,Part-Time,2024-05-23,8.95,1
+AG0213,Orion,Mexico,Email,Intermediate,Part-Time,2022-02-06,10.33,1
+AG0214,Atlas,Remote US,Chat,Intermediate,Full-Time,2024-03-08,16.42,1
+AG0215,Pioneer,Costa Rica,Voice,Senior,Full-Time,2025-03-21,13.77,1
+AG0216,Pioneer,Remote US,Voice,Intermediate,Full-Time,2021-12-10,16.25,1
+AG0217,Summit,Costa Rica,Chat,Junior,Full-Time,2023-10-06,9.8,1
+AG0218,Atlas,Mexico,Voice,Junior,Full-Time,2022-12-13,8.75,1
+AG0219,Atlas,Costa Rica,Email,Junior,Full-Time,2022-04-04,8.33,1
+AG0220,Nova,Mexico,Voice,Intermediate,Full-Time,2023-10-15,10.76,1
+AG0221,Orion,Remote US,Voice,Intermediate,Full-Time,2024-12-06,16.9,1
+AG0222,Orion,Costa Rica,Email,Junior,Part-Time,2022-10-03,8.18,1
+AG0223,Pioneer,Costa Rica,Voice,Junior,Full-Time,2022-07-18,9.01,1
+AG0224,Pioneer,Mexico,Voice,Senior,Full-Time,2022-10-12,12.77,1
+AG0225,Vertex,Costa Rica,Chat,Junior,Full-Time,2025-01-03,9.17,1
+AG0226,Atlas,Mexico,Chat,Junior,Full-Time,2024-03-04,8.11,1
+AG0227,Atlas,Costa Rica,Voice,Intermediate,Full-Time,2022-08-08,9.46,1
+AG0228,Summit,Remote US,Email,Intermediate,Full-Time,2023-12-01,16.48,1
+AG0229,Pioneer,Costa Rica,Chat,Senior,Full-Time,2023-02-25,13.51,1
+AG0230,Vertex,Remote US,Email,Senior,Full-Time,2023-02-03,20.02,1
+AG0231,Nova,Costa Rica,Email,Junior,Full-Time,2022-01-29,8.92,1
+AG0232,Orion,Costa Rica,Chat,Intermediate,Full-Time,2023-11-11,10.31,1
+AG0233,Vertex,Mexico,Chat,Intermediate,Full-Time,2023-06-04,11.11,1
+AG0234,Vertex,Costa Rica,Voice,Intermediate,Full-Time,2025-02-14,11.31,1
+AG0235,Orion,Mexico,Voice,Junior,Full-Time,2023-07-25,8.04,1
+AG0236,Orion,Costa Rica,Voice,Senior,Full-Time,2025-04-12,14.21,1
+AG0237,Summit,Remote US,Voice,Junior,Part-Time,2022-03-12,14.56,1
+AG0238,Orion,Mexico,Email,Intermediate,Part-Time,2023-11-29,9.75,1
+AG0239,Summit,Mexico,Email,Intermediate,Part-Time,2021-12-28,10.93,1
+AG0240,Nova,Costa Rica,Email,Intermediate,Full-Time,2023-06-09,10.64,1

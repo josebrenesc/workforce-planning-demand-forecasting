@@ -1,0 +1,21 @@
+{
+  "actual_contacts": 1376672,
+  "forecast_contacts": 1378912,
+  "wape": 0.139266,
+  "weighted_service_level": 0.873825,
+  "avg_occupancy": 0.69241,
+  "avg_shrinkage": 0.227221,
+  "understaffed_intervals": 5473,
+  "overstaffed_intervals": 12929,
+  "understaffing_cost_usd": 102215.21,
+  "overstaffing_cost_usd": 98048.85,
+  "abandoned_contacts": 21690,
+  "backlog_added": 9916,
+  "avg_schedule_adherence": 0.924746,
+  "absence_rate": 0.073069,
+  "overtime_hours": 642.42,
+  "scheduled_hours": 362700.0,
+  "logged_hours": 336272.03,
+  "total_agents": 240,
+  "total_intervals": 39312
+}

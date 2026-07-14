@@ -1,0 +1,22 @@
+{
+  "worst_forecast_channel": "Email",
+  "lowest_service_channel": "Voice",
+  "lowest_service_level": 0.859128,
+  "highest_understaffing_channel": "Voice",
+  "highest_understaffing_intervals": 2589,
+  "peak_interval_start": "11:30",
+  "peak_interval_channel": "Voice",
+  "peak_interval_avg_contacts": 90.3,
+  "best_forecast_version": "Revised",
+  "best_forecast_version_channel": "Voice",
+  "lowest_adherence_team": "Nova",
+  "lowest_adherence_site": "Remote US",
+  "lowest_adherence_rate": 0.900853,
+  "highest_absence_team": "Nova",
+  "highest_absence_site": "Remote US",
+  "highest_absence_rate": 0.096442,
+  "worst_understaffing_month": "2026-04",
+  "worst_understaffing_month_intervals": 666,
+  "worst_forecast_channel_wape": 0.152775,
+  "best_forecast_version_wape": 0.04311
+}
